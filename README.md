@@ -2,6 +2,10 @@
 
 > A machine learning web app that predicts a patient's health status based on key vitals and lifestyle inputs.
 
+**🔗 Live demo: [health-monitoring-app-md0b.onrender.com](https://health-monitoring-app-md0b.onrender.com/)**
+
+*The demo runs on a free server, so the first load can take up to a minute.*
+
 Built as a final year group project using Flask and scikit-learn with a Decision Tree classifier trained on real health data.
 
 ## What it does
