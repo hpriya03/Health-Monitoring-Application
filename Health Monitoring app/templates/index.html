@@ -2,6 +2,7 @@
 <html >
 <!--From https://codepen.io/frytyler/pen/EGdtg-->
 <head>
+<meta charset="utf-8">
 <!-- CSS only -->
 <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
 <!-- JS, Popper.js, and jQuery -->
@@ -53,51 +54,51 @@ padding: 10px;
   </div>
 
 <div class="form-group">
-    <label for="Age">Age:</label>
-    <input type="text" name="Age" class="form-control" id="Age"  required="required">
+    <label for="Age">Age (years):</label>
+    <input type="number" min="1" max="120" step="any" name="Age" class="form-control" id="Age"  required="required">
   </div>
 
 <div class="form-group">
-    <label for="BMI">BMI:</label>
-    <input type="text" name="BMI" class="form-control" id="BMI"  required="required">
+    <label for="BMI">BMI (Body Mass Index):</label>
+    <input type="number" min="10" max="80" step="any" name="BMI" class="form-control" id="BMI"  required="required">
   </div>
        
 	   <div class="form-group">
-    <label for="TEMP">Temp:</label>
-    <input type="text" name="TEMP" class="form-control" id="TEMP"  required="required">
+    <label for="TEMP">Body temperature (°F):</label>
+    <input type="number" min="90" max="115" step="any" name="TEMP" class="form-control" id="TEMP"  required="required">
   </div>
   
   <div class="form-group">
-    <label for="SBP(BLOOD PRESSURE)">sbp:</label>
-    <input type="text" name="SBP(BLOOD PRESSURE)" class="form-control" id="SBP(BLOOD PRESSURE)"  required="required">
+    <label for="SBP(BLOOD PRESSURE)">Systolic blood pressure (top number, e.g. 120):</label>
+    <input type="number" min="50" max="260" step="any" name="SBP(BLOOD PRESSURE)" class="form-control" id="SBP(BLOOD PRESSURE)"  required="required">
   </div>
   
   <div class="form-group">
-    <label for="Pulse">pulse:</label>
-    <input type="text" name="Pulse" class="form-control" id="Pulse"  required="required">
+    <label for="Pulse">Pulse (beats per minute):</label>
+    <input type="number" min="20" max="250" step="any" name="Pulse" class="form-control" id="Pulse"  required="required">
   </div>
   
   <div class="form-group">
-    <label for="alcohol">select whether alocohol drinker or not:</label>
+    <label for="alcohol">Do you drink alcohol?</label>
     <select name="alcohol" class="form-control" id="alcohol" required="required">
-      <option value=1>yes</option>
-      <option value=0>no</option>
+      <option value=1>Yes</option>
+      <option value=0>No</option>
       
     </select>
   </div>
   
   <div class="form-group">
-    <label for="smoker">select whether alocohol drinker or not:</label>
+    <label for="smoker">Do you smoke?</label>
     <select name="smoker" class="form-control" id="smoker" required="required">
-      <option value=1>yes</option>
-      <option value=0>no</option>
+      <option value=1>Yes</option>
+      <option value=0>No</option>
       
     </select>
   </div>
 	
 		<div class="form-group">
-    <label for="SLEEP HOURS">SLEEP HOURS:</label>
-    <input type="text" name="SLEEP HOURS" class="form-control" id="SLEEP HOURS"  required="required">
+    <label for="SLEEP HOURS">Average sleep per night (hours):</label>
+    <input type="number" min="0" max="24" step="any" name="SLEEP HOURS" class="form-control" id="SLEEP HOURS"  required="required">
   </div>
 		
 		

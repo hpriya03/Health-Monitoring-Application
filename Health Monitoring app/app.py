@@ -4,6 +4,16 @@ from joblib import load
 app = Flask(__name__)
 model = load("model.save")
 
+# Lowest and highest value accepted for each number field
+LIMITS = {
+    'Age': (1, 120),
+    'BMI': (10, 80),
+    'TEMP': (90, 115),
+    'SBP(BLOOD PRESSURE)': (50, 260),
+    'Pulse': (20, 250),
+    'SLEEP HOURS': (0, 24),
+}
+
 @app.route('/')
 def home():
     return render_template('index.html')
@@ -13,10 +23,14 @@ def y_predict():
     '''
     For rendering results on HTML GUI
     '''
-    x_test = [[x for x in request.form.values()]]
-    print(x_test)
-    prediction = model.predict(x_test)
-    print(prediction)
+    try:
+        x_test = [[float(x) for x in request.form.values()]]
+        for name, (low, high) in LIMITS.items():
+            if not low <= float(request.form.get(name, '')) <= high:
+                raise ValueError(name)
+        prediction = model.predict(x_test)
+    except ValueError:
+        return render_template('index.html', prediction_text='Please enter valid numbers'), 400
     output=prediction[0]
     if(output==0):
         pred="He/She is perfectly okay"
@@ -39,4 +53,4 @@ def predict_api():
     return jsonify(output)'''
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(port=5001)

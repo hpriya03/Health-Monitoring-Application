@@ -60,21 +60,21 @@ User enters vitals (Flask form)
 ### 1. Install dependencies
 
 ```bash
-pip install flask scikit-learn pandas numpy joblib
+cd "Health Monitoring app"
+pip install -r requirements.txt
 ```
 
 ### 2. Train the model (if `model.save` is missing)
 
-Open and run `preprocessing.ipynb`. It cleans the dataset, trains the Decision Tree, and saves `model.save` via joblib.
+Install the notebook packages with `pip install jupyter matplotlib seaborn`, then open and run `preprocessing.ipynb`. It cleans the dataset, trains the Decision Tree, and saves `model.save` via joblib.
 
 ### 3. Run the app
 
 ```bash
-cd "Health Monitoring app"
 python app.py
 ```
 
-Then open `http://127.0.0.1:5000` in your browser.
+Then open `http://127.0.0.1:5001` in your browser.
 
 ## Project Structure
 
